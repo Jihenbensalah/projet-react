@@ -1,0 +1,47 @@
+.container {
+  text-align: center;
+  margin-top: 4px;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Make buttons sit next to each other */
+button {
+  display: inline-block;         /* prevent full-width stretch */
+  padding: 8px 20px;             /* balanced padding */
+  margin: 8px;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+  width: auto;                   /* remove forced width */
+  height: auto;                  /* remove forced height */
+}
+
+/* Start button */
+button:first-of-type {
+  background: linear-gradient(135deg, #ff4d79, #ff0066);
+  box-shadow: 0 3px 6px rgba(255, 0, 102, 0.2);
+}
+
+button:first-of-type:hover {
+  background: linear-gradient(135deg, #ff3385, #e6005c);
+  transform: scale(1.03);
+}
+
+/* Stop button */
+button:last-of-type {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  box-shadow: 0 3px 6px rgba(0, 86, 179, 0.2);
+}
+button:last-of-type {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  box-shadow: 0 3px 6px rgba(0, 86, 179, 0.2);
+}
+
+button:last-of-type:hover {
+  background: linear-gradient(135deg, #3399ff, #004999);
+  transform: scale(1.03);
+}

@@ -1,0 +1,74 @@
+.admin-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #4b224b;
+  background: #fff0f6;
+  min-height: 100vh;
+  text-align: center;
+}
+.admin-btn-back {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #ffc1e3;
+  color: #4b224b;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 30px;
+  transition: all 0.2s;
+}
+
+.admin-btn-back:hover {
+  background: #ff99cc;
+}
+
+.admin-container h1 {
+  font-size: 32px;
+  color: #b0006d;
+  margin-bottom: 50px;
+}
+.admin-card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.admin-card {
+  text-decoration: none;
+  background: #ff66b3;
+  color: white;
+  width: 280px;
+  height: 160px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  box-shadow: 0 8px 20px rgba(255,102,179,0.3);
+}
+
+.admin-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(255,102,179,0.4);
+  background: #e6008c;
+}
+
+.admin-card-content h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.admin-card-content p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+@media (max-width: 900px) {
+  .admin-card-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

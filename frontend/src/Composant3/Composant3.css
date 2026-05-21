@@ -1,0 +1,8 @@
+.composant3 {
+  border: 1px solid black;
+  background-color: #fff3e0;
+  padding: 30px;
+  text-align: center;
+  font-size: 50px;
+  flex: 1;
+}

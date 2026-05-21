@@ -1,0 +1,116 @@
+
+.etudiant-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 20px;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #fff0f6, #ffe6f0);
+  min-height: 100vh;
+  text-align: center;
+  color: #4b224b;
+  box-sizing: border-box;
+}
+
+.etudiant-btn-back {
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  background: #ff99cc;
+  color: #4b224b;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 40px;
+  box-shadow: 0 5px 15px rgba(255,153,204,0.3);
+  transition: all 0.3s ease;
+}
+
+.etudiant-btn-back:hover {
+  background: #e6008c;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(230,0,140,0.3);
+}
+.etudiant-container h1 {
+  font-size: 36px;
+  color: #b0006d;
+  margin-bottom: 50px;
+}
+
+.etudiant-container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #9b005f;
+}
+.etudiant-button-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+.etudiant-btn {
+  background: linear-gradient(135deg, #ff66b3, #ff3399);
+  color: white;
+  padding: 20px 40px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(255,102,179,0.3);
+}
+
+.etudiant-btn:hover {
+  background: linear-gradient(135deg, #e6008c, #cc0077);
+  box-shadow: 0 8px 25px rgba(230,0,140,0.4);
+  transform: translateY(-3px);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  margin-bottom: 50px;
+}
+
+table th, table td {
+  padding: 15px 20px;
+  text-align: left;
+  font-weight: 500;
+}
+
+table thead {
+  background: #ff99cc;
+  color: #4b224b;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+table tbody tr {
+  transition: all 0.2s;
+}
+
+table tbody tr:hover {
+  background: #ffe6f0;
+  transform: scale(1.01);
+}
+@media (max-width: 768px) {
+  .etudiant-btn {
+    padding: 16px 32px;
+    font-size: 16px;
+  }
+
+  table th, table td {
+    padding: 12px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .etudiant-button-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
